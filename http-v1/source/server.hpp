@@ -867,7 +867,6 @@ class Connection : public std::enable_shared_from_this<Connection> {
 private:
   uint64_t _conn_id;
 
-  int _sockfd;
   bool _enable_inactive_release; //默认为false
   EventLoop *_loop;
   ConnStatu _status;
